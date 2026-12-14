@@ -1,0 +1,5 @@
+# Phase 1-2 runtime dependencies. Versions are NOT pinned here on purpose:
+# pin them with `pip freeze` only after scripts/check_environment.py passes on your PC.
+numpy
+opencv-python
+mediapipe

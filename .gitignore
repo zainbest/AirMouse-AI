@@ -1,0 +1,46 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+.env
+backups/
+dist/
+build/
+logs/
+# never commit biometric data or recordings
+*.template
+*.mp4
+*.avi
+
+# AirMouse AI private security data
+owner_auth.json
+**/owner_auth.json
+*.pem
+*.key
+*.secret
+
+# Local user data and runtime files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Development backups
+*.backup
+*.backup.*
+*.backup-*
+*_backup_*
+*pre_auth*
+
+# Development backups
+*.backup
+*.backup.*
+*.backup-*
+*_backup_*
+*pre_auth*
+
+scripts/*working_*.py
